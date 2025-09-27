@@ -1,0 +1,7 @@
+{
+    "sender_email": "your_email@qq.com",
+    "password": "your_app_password",
+    "receiver_email": "receiver@qq.com",
+    "smtp_server": "smtp.qq.com",
+    "smtp_port": 587
+}

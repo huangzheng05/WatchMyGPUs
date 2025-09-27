@@ -1,0 +1,14 @@
+[Unit]
+Description=GPU Monitor Service
+After=graphical.target
+
+[Service]
+Type=simple
+User=your_username
+WorkingDirectory=/path/to/gpu/monitor
+ExecStart=/usr/bin/python3 gpu_monitor.py --gpus 0 1 --interval 30
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
